@@ -39,10 +39,6 @@
 <p><a href="https://github.com/theruknology/llm-rs">llm-rs</a> is a learning project: implementing transformer inference in Rust, targeting WebAssembly. Work in progress.</p>
 </details>
 
-<h2>peek, in use</h2>
-<p>Search for an earlier error, then jump back to it in tmux.</p>
-<p><a href="https://github.com/theruknology/peek"><img src="https://raw.githubusercontent.com/theruknology/peek/main/docs/peek-demo.gif" width="100%" alt="Peek demo: a natural-language query retrieves terminal output and jumps to the matching tmux pane. The repository includes a text walkthrough." /></a></p>
-
 <p><sub>Other tools used across these projects: Docker, Prometheus, Vite, sqlite-vec and Ratatui.</sub></p>
 
 <h2>On GitHub</h2>
